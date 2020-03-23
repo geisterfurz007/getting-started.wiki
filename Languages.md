@@ -74,7 +74,7 @@ message:
 
 
 ### System languages
-These are one step higher than assembly. They tell the computer *what* to do and *how* to do it. A *compiler* takes the code and translates it to the *assembler*. This translation is an opportunity to perform many, many optimizations.
+These are one layer higher than assembly. They tell the computer *what* to do and *how* to do it. A *compiler* takes the code and translates it to the *assembler*. This translation is an opportunity to perform many, many optimizations.
 
 Languages in this family are extremely quick and actually reasonable for humans to work in, compared to assembly. They often work 'close to metal' and require the developer to be more verbose and specific, with the benefit of having more control and performance.
 
@@ -113,13 +113,13 @@ int main()
 
 #### C++
 
-C++ is a highly flexible and efficient language. It was originally made as an extension to C, adding the concept of 'classes'. While C thinks in actions, C++ can think in *objects*, which are like collections of functions and data.
+C++ is a highly flexible and efficient language. It was originally made as an extension to C, adding the concept of 'classes'. While C thinks in functions, C++ can think in *objects*, which are like collections of functions and data.
 
 ![OOP](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-object_oriented_programming.png) 
 
 It's easier for humans to think of things as 'objects', which made this extension to C quite popular.
 
-In the 2011 release of C++, the language entered the era of "Modern C++", which is considered a completely different language than traditional C++. A large feature set of much-desired functionality was introduced, most importantly allowing safer handling of memory, standardized threading support, and improved performance.
+In the 2011 release of C++, the language entered the era of "Modern C++", which is considered a completely different language than C and even traditional C++. A large feature set of much-desired functionality was introduced, most importantly allowing safer handling of memory, standardized threading support, and improved performance.
 
 The 2014 and 2017 releases furthered the modern era, with 2020 and 2023 to come. Many online resources and code bases do not utilize modern C++ and thus give a C++ a bad rap of being a legacy language.
 
@@ -135,8 +135,9 @@ C++ is almost always used over C, since it provides more features and is practic
 * Embedded systems (e.g. cameras, smart watches)
 * Desktop applications (e.g. Photoshop)
 * Web browsers (e.g. Chrome)
-* Games
-* GUIs
+* Games (often console or PC-based, not web-based)
+* Game engines (e.g. Unreal Engine 4, Unity)
+* Some GUIs
 * Database software
 * Advanced computation and graphics
 * Enterprise software (also advanced application like flight simulation)
