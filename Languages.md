@@ -76,9 +76,23 @@ message:
 ### System languages (C and C++)
 These are one step higher than assembly. They tell the computer *what* to do and *how* to do it. A *compiler* takes the code and translates it to the *assembler*. This translation is an opportunity to perform many, many optimizations.
 
-Languages in this family are extremely quick and actually reasonable for humans to work in, compared to assembly. They often work 'closer to metal' and require the developer to be more verbose and specific, with the benefit of having more control and performance.
+Languages in this family are extremely quick and actually reasonable for humans to work in, compared to assembly. They often work 'close to metal' and require the developer to be more verbose and specific, with the benefit of having more control and performance.
 
 #### C
+
+**C is the grandfather language**. Many other languages are implemented in C. Learning C provides a strong foundation of how computers work.
+
+It is a general-purpose, low-level language (though high-level compared to assembly). It is simple, fast, and dangerous due to its manipulation of raw memory addresses.
+
+C thinks in actions. An action takes in data and performs some logic. These are *functions*. 
+
+##### Where it's used
+
+* Operating systems (e.g. Linux)
+* Embedded systems (e.g. cameras, smart watches)
+* Desktop applications (e.g. Photoshop)
+* Web browsers (e.g. Chrome)
+* ...
 
 ##### Displaying 'Hello, World!'
 ```
@@ -91,7 +105,36 @@ int main()
 }
 ```
 
+##### Good resources
+
 #### C++
+
+C++ was originally made as an extension to C, adding the concept of 'classes'. While C thinks in actions, C++ can think in *objects*, which are like collections of functions and data.
+
+![OOP](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-object_oriented_programming.png) 
+
+It's easier for humans to think of things as 'objects', which made this extension to C quite popular.
+
+In the 2011 release of C++, the language entered the era of "Modern C++", which is considered a completely different language than traditional C++. A large feature set of much-desired functionality was introduced, most importantly allowing safer handling of memory, standardized threading support, and improved performance.
+
+The 2014 and 2017 releases furthered the modern era. Many online resources and code bases do not utilize modern C++ and thus give a C++ a bad rap of being a legacy language.
+
+C++ introduces many advanced programming concepts, and is considered by many to be the **most complex (well-known) programming language**. With great power, comes great responsibility!
+
+##### Where it's used
+
+C++ is almost always used over C. There should be a specific reason to use C over C++.
+
+* Operating systems (e.g. Linux)
+* Embedded systems (e.g. cameras, smart watches)
+* Desktop applications (e.g. Photoshop)
+* Web browsers (e.g. Chrome)
+* Games
+* GUIs
+* Database software
+* Advanced computation and graphics
+* Enterprise software (also advanced application like flight simulation)
+* Libraries (e.g. providing high-performance functionality to others)
 
 ##### Displaying 'Hello, World!'
 ```
@@ -103,6 +146,13 @@ int main()
   return 0;
 }
 ```
+#### Good resources
+
+These are hard to come by for modern C++!
+
+* [Effective Modern C++ (book)](https://www.amazon.com/Effective-Modern-Specific-Ways-Improve/dp/1491903996)
+* [Everything else](https://github.com/fffaraz/awesome-cpp)
+
 
 ### Application languages
 
