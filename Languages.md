@@ -30,6 +30,135 @@ One major difference between human and programming languages is that *programmin
 Making a language incredibly fast often requires the programmer to more closely interact with the low-level details of the code, for example. There are all sorts of languages, each with their own pros, cons, and intentions.
 
 
-# Python
+## Types of programming languages
+### Native language
+The native language of computers is binary. The only 'person' that can translate to binary code is the "assembler". This translator takes code from the *Assembly* language and turns it into 1's and 0's.
 
-# Javascript
+#### Assembly
+
+Think of assembly as telling computers *what* to do, precisely. Take this value from this register, move it to that register. It is essentially binary but in human-readable form. 
+
+Assembly is very rarely programmed in anymore, often only for a small performance gain in an important part of the code (e.g. part of the code that gets called billions of times).
+
+##### Displaying 'Hello, World!'
+```
+# ----------------------------------------------------------------------------------------
+# Writes "Hello, World" to the console using only system calls. Runs on 64-bit Linux only.
+# To assemble and run:
+#
+#     gcc -c hello.s && ld hello.o && ./a.out
+#
+# or
+#
+#     gcc -nostdlib hello.s && ./a.out
+# ----------------------------------------------------------------------------------------
+
+        .global _start
+
+        .text
+_start:
+        # write(1, message, 13)
+        mov     $1, %rax                # system call 1 is write
+        mov     $1, %rdi                # file handle 1 is stdout
+        mov     $message, %rsi          # address of string to output
+        mov     $13, %rdx               # number of bytes
+        syscall                         # invoke operating system to do the write
+
+        # exit(0)
+        mov     $60, %rax               # system call 60 is exit
+        xor     %rdi, %rdi              # we want return code 0
+        syscall                         # invoke operating system to exit
+message:
+        .ascii  "Hello, world\n"
+```
+
+
+### System languages (C and C++)
+These are one step higher than assembly. They tell the computer *what* to do and *how* to do it. A *compiler* takes the code and translates it to the *assembler*. This translation is an opportunity to perform many, many optimizations.
+
+Languages in this family are extremely quick and actually reasonable for humans to work in, compared to assembly. They often work 'closer to metal' and require the developer to be more verbose and specific, with the benefit of having more control and performance.
+
+#### C
+
+##### Displaying 'Hello, World!'
+```
+#include <stdio.h>
+
+int main()
+{
+  printf("Hello, World!\n");
+  return 0;
+}
+```
+
+#### C++
+
+##### Displaying 'Hello, World!'
+```
+#include <iostream>
+
+int main()
+{
+  std::cout << "Hello, World!" << std::endl;
+  return 0;
+}
+```
+
+### Application languages
+
+Application languages provide a platform on which to build applications. If you want to build a GUI or make an App, these languages are designed for it. They generally have some overhead and 'bloat', compared to system languages, to provide this platform/convenience.
+
+#### Java
+
+##### Displaying 'Hello, World!'
+```
+public class HelloWorld
+{
+  public static void main(String args[])
+  {
+    System.out.println("Hello, World!");
+  }
+}
+```
+#### C#
+
+##### Displaying 'Hello, World!'
+```
+using System;
+					
+public class Program
+{
+  public static void Main()
+  {
+    Console.WriteLine("Hello, World!");
+  }
+}
+```
+
+### Scripting languages
+
+Scripting languages have the goal of making something work with as little code as possible. Whereas system languages are meant to be fast for the computer, scripting languages are meant to be fast for the developer. 
+
+For the same reason, scripting languages are arguably the simplest to learn and use, because they are designed specifically for that. The convenience of quick functionality and ease-of-use results in poor relative performance.
+
+#### Python
+
+#### JavaScript
+
+#### Perl
+
+#### IDL
+
+#### R
+
+### Domain-specific languages
+
+These languages were built specifically for a main purpose. In comparison, scripting languages are meant to be easy-to-use, but they do not have a specific purpose.
+
+#### Fortran
+
+Built for math.
+
+#### PHP
+
+Built for generating web pages.
