@@ -191,7 +191,7 @@ Scripting languages have the goal of **making something work with as little code
 
 For the same reason, scripting languages are arguably the simplest to learn and use, because they are designed specifically for that. The convenience of quick functionality and ease-of-use results in poor relative performance.
 
-But that does not mean that scripting languages are *bad* to use. In many applications, you do not need to speed of a system language. If you just want to automate a task or parse some text, scripting is the way to go. The introduced complexity of lower-level languages make the applications more *bug-prone*, *harder to maintain*, and require more *time-investment*, so it is often suggested to use a higher-level language when you can.
+But that does not mean that scripting languages are *bad* to use. In many applications, you do not need the speed of a system language. If you just want to automate a task or parse some text, scripting is the way to go. The introduced complexity of lower-level languages make the applications more *bug-prone* (it's more complex than that, but in general: less lines ~= less bugs), *harder to maintain*, and require more *time-investment*, so it is often suggested to use a higher-level language when you can.
 
 #### Python
 
