@@ -187,9 +187,11 @@ public class Program
 
 ### Scripting languages
 
-Scripting languages have the goal of making something work with as little code as possible. Whereas system languages are meant to be fast for the computer, scripting languages are meant to be fast for the developer. 
+Scripting languages have the goal of **making something work with as little code as possible**. Whereas system languages are meant to be fast for the computer, scripting languages are meant to be fast for the developer. 
 
 For the same reason, scripting languages are arguably the simplest to learn and use, because they are designed specifically for that. The convenience of quick functionality and ease-of-use results in poor relative performance.
+
+But that does not mean that scripting languages are *bad* to use. In many applications, you do not need to speed of a system language. If you just want to automate a task or parse some text, scripting is the way to go. The introduced complexity of lower-level languages make the applications more *bug-prone*, *harder to maintain*, and require more *time-investment*, so it is often suggested to use a higher-level language when you can.
 
 #### Python
 
