@@ -73,7 +73,7 @@ message:
 ```
 
 
-### System languages (C and C++)
+### System languages
 These are one step higher than assembly. They tell the computer *what* to do and *how* to do it. A *compiler* takes the code and translates it to the *assembler*. This translation is an opportunity to perform many, many optimizations.
 
 Languages in this family are extremely quick and actually reasonable for humans to work in, compared to assembly. They often work 'close to metal' and require the developer to be more verbose and specific, with the benefit of having more control and performance.
@@ -84,7 +84,11 @@ Languages in this family are extremely quick and actually reasonable for humans 
 
 It is a general-purpose, low-level language (though high-level compared to assembly). It is simple, fast, and dangerous due to its manipulation of raw memory addresses.
 
-C thinks in actions. An action takes in data and performs some logic. These are *functions*. 
+C thinks in actions. An action takes in data and performs some logic. These are called *functions*. 
+
+One note about C's philosophy:
+C is *simple stupid*. To solve a problem in C, the philosophy is to write more C code. The language is very simple and lean.
+In the following languages (C++, Rust) you will see that they take the 'kitchen-sink' approach: they try to solve problems by adding more language features. They are simply different approaches.
 
 ##### Where it's used
 
@@ -109,7 +113,7 @@ int main()
 
 #### C++
 
-C++ was originally made as an extension to C, adding the concept of 'classes'. While C thinks in actions, C++ can think in *objects*, which are like collections of functions and data.
+C++ is a highly flexible and efficient language. It was originally made as an extension to C, adding the concept of 'classes'. While C thinks in actions, C++ can think in *objects*, which are like collections of functions and data.
 
 ![OOP](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-object_oriented_programming.png) 
 
@@ -117,13 +121,15 @@ It's easier for humans to think of things as 'objects', which made this extensio
 
 In the 2011 release of C++, the language entered the era of "Modern C++", which is considered a completely different language than traditional C++. A large feature set of much-desired functionality was introduced, most importantly allowing safer handling of memory, standardized threading support, and improved performance.
 
-The 2014 and 2017 releases furthered the modern era. Many online resources and code bases do not utilize modern C++ and thus give a C++ a bad rap of being a legacy language.
+The 2014 and 2017 releases furthered the modern era, with 2020 and 2023 to come. Many online resources and code bases do not utilize modern C++ and thus give a C++ a bad rap of being a legacy language.
 
-C++ introduces many advanced programming concepts, and is considered by many to be the **most complex (well-known) programming language**. With great power, comes great responsibility!
+*Note: If you want to avoid triggering C and C++ developers, never write the term C/C++ as if they are the same language. They are different philosophies and languages altogether.*
+
+C++ introduces many advanced programming concepts, and is considered by many to be the **most complex programming language in the world**. This is not a bragging point, but rather it shows the amount of complex features the language provides. More and more advanced features are added every release, with no strictly-defined way to use them. This, combined with needing to be backwards compatible to C, makes it a challenging language to learn, but behind it is a lot of technical brilliance.
 
 ##### Where it's used
 
-C++ is almost always used over C. There should be a specific reason to use C over C++.
+C++ is almost always used over C, since it provides more features and is practically fully backwards-compatible with it. There should be a specific reason to use C over C++, such as compilation size.
 
 * Operating systems (e.g. Linux)
 * Embedded systems (e.g. cameras, smart watches)
@@ -146,13 +152,47 @@ int main()
   return 0;
 }
 ```
-#### Good resources
+##### Good resources
 
 These are hard to come by for modern C++!
 
 * [Effective Modern C++ (book)](https://www.amazon.com/Effective-Modern-Specific-Ways-Improve/dp/1491903996)
 * [Everything else](https://github.com/fffaraz/awesome-cpp)
 
+#### Rust
+
+Rust is a relatively new systems language that is gaining quite some traction. It was designed by Mozilla and is contributed to by the community. It has won the "most loved programming language" spot in the Developer Survey for 3 years in a row.
+
+Since Rust is written 'from the ground-up' (somewhat) with no strong backwards compatibility requirements, it has had the opportunity to implement many aspects in a cleaner, well-thought-out manner. Even so, every design decision must come with trade-offs.
+
+The big focus of Rust is on providing memory safety while maintaining high performance. It is not intended to be a complete C or C++ replacement, however it operates in some overlapping fields. Rust is much more similar to C++ than C in specs and philosophy.
+
+##### Displaying 'Hello, World!'
+```
+fn main()
+{
+  println!("Hello, World!");
+}
+```
+
+##### Where it's used
+
+It is unclear what marketshare Rust will exactly take, but it aims to infiltrate many of the same fields as C++. At the moment it has not been strongly developed for embedded systems or games.
+
+* Web browsers (Mozilla invented the damn language)
+* JavaScript engine programming
+* Systems programming
+* Embedded systems (once rust-embedded is further developed)
+* Node.js modules
+* WebAssembly programming
+
+Rust is not currently great for GUI nor game development.
+
+*Note: Since Rust is so new, there are not many jobs for it. Instead, there are job listings for C++ developers with a little Rust experience, since the languages are somewhat similar and some companies are refactoring C++ code to Rust.*
+
+##### Good resources
+
+* [The website itself](https://www.rust-lang.org/)
 
 ### Application languages
 
