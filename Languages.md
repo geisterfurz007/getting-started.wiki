@@ -113,19 +113,19 @@ int main()
 
 #### C++
 
-C++ is a highly flexible and efficient language. It was originally made as an extension to C, adding the concept of 'classes'. While C thinks in functions, C++ can think in *objects*, which are like collections of functions and data.
+C++ is a highly flexible and efficient language. There are many advanced programming features which allow complicated tasks to be solved with clean, optimized code. Due to the number of advanced features and its backwards compatibility, C++ is also considered by many to be **the most complicated programming language**.
+
+C++ was originally made as an extension to C, adding the concept of 'classes'. While C thinks in functions, C++ can think in *objects*, which are like collections of functions and data.
 
 ![OOP](https://cdn.ttgtmedia.com/rms/onlineimages/whatis-object_oriented_programming.png) 
 
-It's easier for humans to think of things as 'objects', which made this extension to C quite popular.
+It's usually easier for humans to think of things as 'objects', which made this extension to C quite popular.
 
 In the 2011 release of C++, the language entered the era of "Modern C++", which is considered a completely different language than C and even traditional C++. A large feature set of much-desired functionality was introduced, most importantly allowing safer handling of memory, standardized threading support, and improved performance.
 
 The 2014 and 2017 releases furthered the modern era, with 2020 and 2023 to come. Many online resources and code bases do not utilize modern C++ and thus give a C++ a bad rap of being a legacy language.
 
-*Note: If you want to avoid triggering C and C++ developers, never write the term C/C++ as if they are the same language. They are different philosophies and languages altogether.*
-
-C++ introduces many advanced programming concepts, and is considered by many to be the **most complex programming language in the world**. This is not a bragging point, but rather it shows the amount of complex features the language provides. More and more advanced features are added every release, with no strictly-defined way to use them. This, combined with needing to be backwards compatible to C, makes it a challenging language to learn, but behind it is a lot of technical brilliance.
+*Note: If you want to avoid triggering C and C++ developers, be careful writing the term C/C++ as if they are the same language. They are different philosophies and languages altogether. However, if something works in C, then it also works in C++ (with very few exceptions).*
 
 ##### Where it's used
 
@@ -158,6 +158,7 @@ int main()
 These are hard to come by for modern C++!
 
 * [Effective Modern C++ (book)](https://www.amazon.com/Effective-Modern-Specific-Ways-Improve/dp/1491903996)
+* [learncpp.com](https://learncpp.com)
 * [Everything else](https://github.com/fffaraz/awesome-cpp)
 
 #### Rust
@@ -228,13 +229,44 @@ public class Program
 
 ### Scripting languages
 
-Scripting languages have the goal of **making something work with as little code as possible**. Whereas system languages are meant to be fast for the computer, scripting languages are meant to be fast for the developer. 
+_"My coworker wrote a script waits exactly 17 seconds (!), then opens a telnet session to our coffee-machine (we had no frikin idea the coffee machine is on the network, runs linux and has a TCP socket up and running) and sends something like `sys brew`. Turns out this thing starts brewing a mid-sized half-caf latte and waits another 24 (!) seconds before pouring it into a cup. The timing is exactly how long it takes to walk to the machine from the dudes desk."_ - A scripting story
 
-For the same reason, scripting languages are arguably the simplest to learn and use, because they are designed specifically for that. The convenience of quick functionality and ease-of-use results in poor relative performance.
+Scripting languages have the goal of **making something work with as little code as possible**. Whereas system languages are meant to be fast for the computer, scripting languages are meant to be fast for the developer. In some cases, one line of a scripting language can equate to dozens of lines in a systems language.
+
+For the same reason, scripting languages are arguably the simplest to learn and use, because they are designed specifically for that. The convenience of quick functionality and ease-of-use results in poor relative performance. There are technical reasons for this, but the gist is: the same functionality that allows the syntax to be so simple is also the reason why the code cannot be as heavily optimized.
 
 But that does not mean that scripting languages are *bad* to use. In many applications, you do not need the speed of a system language. If you just want to automate a task or parse some text, scripting is the way to go. The introduced complexity of lower-level languages make the applications more *bug-prone* (it's more complex than that, but in general: less lines ~= less bugs), *harder to maintain*, and require more *time-investment*, so it is often suggested to use a higher-level language when you can.
 
 #### Python
+
+Python is one of the big players in the scripting and programming world. 
+
+It is a general-purpose, object-oriented scripting language. It is highly flexible with some of the simplest syntax of any popular language. Being object-oriented, which is not *that* common for scripting languages, makes the language easier to build large code bases with many interactive pieces.
+
+Python is an *interpreted* language, which more-or-less means that it is being run line-by-line (with some optimizations beforehand). This makes it easier to debug and also enables a lot of convenient functionality (because the interpreter doesn't need to know all the details of your program beforehand). Python is implemented in C under-the-hood, like many languages.
+
+##### Displaying 'Hello, World!'
+`print("Hello, World!")`
+
+Ah, the glory of scripting languages.
+
+##### Where it's used
+
+Python has a wide variety of applications. One such application is to use it as 'wrapper code' to some task. For example, there are many machine learning libraries that are efficiently implemented and expose code that Python can utilize. So, for example, people write Python code that interacts with these neural network libraries and hence create models.
+
+Python is also quite useful for general scripting. 
+
+* Web and internet development (mostly applications, not so much for UX)
+* Desktop GUI applications
+* Scientific and numeric applications (like machine learning)
+* General scripting (build control, test management, etc)
+* Introductory language to programming
+* Database management
+* Some game development
+* Web scraping
+* ...
+
+##### Good resources
 
 #### JavaScript
 
